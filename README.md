@@ -10,7 +10,7 @@
 
 - 🔭 I’m currently working on [FilmRatio for Letterboxd](https://github.com/singh-ab/filmratio)
 
-- 🌱 I’m currently learning **Distributed Systems, Langchain, Kubernetes**
+- 🌱 I’m currently learning **Agentic AI and orchestration**
 
 - 👨‍💻 My projects are available at [singh-abhay.web.app](https://singh-abhay.web.app/)
 
